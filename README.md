@@ -1,6 +1,5 @@
 # Interpolación: Lagrange vs. Diferencias Divididas de Newton
 
-Práctica de la unidad 5 — SCC-1017 Métodos Numéricos
 Instituto Tecnológico Superior de Xalapa — Ingeniería en Sistemas Computacionales
 
 ## Descripción
@@ -26,4 +25,4 @@ termino *= (xEval - x[j]) / (x[i] - x[j]);
 ```
 
 ## Autor
-Nombre del alumno — Número de control
+Juan Guerrero Alexis - 227O03138
